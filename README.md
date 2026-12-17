@@ -8,11 +8,6 @@
 [![Supabase](https://img.shields.io/badge/supabase-PostgreSQL%2015+-3ecf8e.svg)](https://supabase.com/)
 [![License](https://img.shields.io/badge/license-Private-orange.svg)](#)
 
----
-
-**Welcome, TOPPAN recruitment team, and thank you for the opportunity to share this project with you.** I hope you have as much fun going through it as I did building it :)
-
----
 
 ## Overview
 
